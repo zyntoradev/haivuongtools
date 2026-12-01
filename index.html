@@ -1,0 +1,251 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tools Hosting</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --panel: #121a2e;
+      --text: #eef2ff;
+      --muted: #a4aec4;
+      --accent: #6d8cff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 8%;
+      border-bottom: 1px solid #ffffff14;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: .3px;
+    }
+
+    .logo span { color: var(--accent); }
+
+    nav { display: flex; gap: 26px; }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: white; }
+
+    .hero {
+      max-width: 1050px;
+      margin: 100px auto 85px;
+      padding: 0 24px;
+      text-align: center;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 13px;
+      border: 1px solid #6d8cff55;
+      border-radius: 30px;
+      color: #aebeff;
+      font-size: 13px;
+      background: #6d8cff12;
+    }
+
+    h1 {
+      margin: 24px 0 16px;
+      font-size: clamp(36px, 6vw, 60px);
+      line-height: 1.08;
+    }
+
+    h1 span { color: var(--accent); }
+
+    .intro {
+      max-width: 650px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .actions {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 20px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .primary {
+      color: white;
+      background: var(--accent);
+    }
+
+    .secondary {
+      color: var(--text);
+      border: 1px solid #ffffff2b;
+    }
+
+    .section {
+      max-width: 1050px;
+      margin: 0 auto 90px;
+      padding: 0 24px;
+    }
+
+    .section h2 {
+      text-align: center;
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
+
+    .section-lead {
+      text-align: center;
+      color: var(--muted);
+      margin: 0 auto 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid #ffffff12;
+      padding: 24px;
+      border-radius: 14px;
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: #6d8cff20;
+      color: #9db1ff;
+      font-size: 19px;
+    }
+
+    .card h3 {
+      margin: 18px 0 9px;
+      font-size: 17px;
+    }
+
+    .card p {
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    footer {
+      border-top: 1px solid #ffffff14;
+      padding: 25px 8%;
+      text-align: center;
+      color: #8792aa;
+      font-size: 13px;
+    }
+
+    @media(max-width: 700px) {
+      header { padding: 0 20px; }
+      nav { gap: 13px; }
+      nav a { font-size: 12px; }
+      .hero { margin: 75px auto 65px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">TOOLS<span>HOSTING</span></div>
+    <nav>
+      <a href="#home">Trang chủ</a>
+      <a href="#about">Giới thiệu</a>
+      <a href="#tools">Công cụ</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="tag">Nền tảng công cụ dành cho hosting</div>
+      <h1>Công cụ hữu ích,<br><span>quản lý dễ dàng.</span></h1>
+      <p class="intro">
+        Chào mừng bạn đến với Tools Hosting — nơi tổng hợp
+        những công cụ tiện ích, hỗ trợ kiểm tra và quản lý
+        dịch vụ hosting một cách nhanh chóng.
+      </p>
+
+      <div class="actions">
+        <a class="btn primary" href="#tools">Khám phá công cụ</a>
+        <a class="btn secondary" href="#about">Tìm hiểu thêm</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>Về website</h2>
+      <p class="section-lead">
+        Một nơi tập hợp các tiện ích cần thiết cho người dùng hosting.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>Nhanh chóng</h3>
+          <p>Truy cập và sử dụng các công cụ trực tiếp trên website.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🧰</div>
+          <h3>Dễ sử dụng</h3>
+          <p>Giao diện đơn giản, rõ ràng, dễ tìm chức năng cần dùng.</p>
+        </article>
+
+        <article class="card">
+          <div class="icon">🌐</div>
+          <h3>Tập trung</h3>
+          <p>Tổng hợp tiện ích hỗ trợ hosting tại một địa điểm.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <h2>Công cụ sắp ra mắt</h2>
+      <p class="section-lead">
+        Danh sách công cụ sẽ được cập nhật trong các bước tiếp theo.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Tools Hosting. All rights reserved.
+  </footer>
+</body>
+</html>
